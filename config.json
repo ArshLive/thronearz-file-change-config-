@@ -1,6 +1,6 @@
 {
   "schema": "thronearz-config-v2",
-  "exportedAt": "2026-12-31T08:55:45.980Z",
+  "exportedAt": "2026-12-31T08:59:02.524Z",
   "config": {
     "appName": "ThroneArz Command",
     "tagline": "Fast, Free & 100% Client-Side File Suite",
@@ -214,11 +214,11 @@
       "apkUrl": "https://github.com/ArshLive/thronearz-file-change/releases/download/v1.2.0/app-debug.apk"
     },
     "installButton": {
-      "enabled": true,
+      "enabled": false,
       "label": "Install ThroneArz Studio",
       "downloadUrl": "https://github.com/ArshLive/thronearz-file-change/releases/download/v1.2.0/app-debug.apk",
       "version": "",
-      "openInNewTab": true
+      "openInNewTab": false
     },
     "passportTool": {
       "enabled": true,
