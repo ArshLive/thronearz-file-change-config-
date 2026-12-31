@@ -2,7 +2,7 @@
   "schema": "thronearz-config-v2",
   "exportedAt": "2026-12-31T08:59:02.524Z",
   "config": {
-    "appName": "ThroneArz Command",
+    "appName": "ThroneArz Studio",
     "tagline": "Fast, Free & 100% Client-Side File Suite",
     "heroTitle": "Convert, Compress & Edit Files Privately on Your Device",
     "heroSubtitle": "Process PDFs, hit exact KB targets for exam uploads, convert spreadsheets & notes to Word/PDF, and extract 192kbps MP3 audio — no signup, no servers.",
